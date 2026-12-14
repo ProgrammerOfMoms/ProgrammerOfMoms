@@ -7,6 +7,7 @@ I build web applications and command-line tools. My home lab is where I try out 
 ## Focus Areas
 
 - **Backend development** — Web applications and small services with Python and Django.
+- **Applied AI** — I use sentence embeddings to search Markdown notes in [Note Lens](https://github.com/ProgrammerOfMoms/note-lens) and train a text classifier to route support requests in [Ticket Triage](https://github.com/ProgrammerOfMoms/ticket-triage).
 - **Home automation** — Device integrations, sensor monitoring, and tools like [Gapwatch](https://github.com/ProgrammerOfMoms/gapwatch) for finding gaps in sensor logs.
 - **Developer tools** — Utilities like [JSON Trail](https://github.com/ProgrammerOfMoms/json-trail), which shows what changed between two JSON files.
 
