@@ -13,3 +13,7 @@ I build web applications and command-line tools. My home lab is where I try out 
 ## Interests
 
 I enjoy experimenting with self-hosted services and exploring how AI assistants can help with everyday programming tasks.
+
+## Connect
+
+- [LinkedIn](https://www.linkedin.com/in/david-tokhunts-5007b5410)
