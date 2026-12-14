@@ -13,7 +13,3 @@ I build web applications and command-line tools. My home lab is where I try out 
 ## Interests
 
 I enjoy experimenting with self-hosted services and exploring how AI assistants can help with everyday programming tasks.
-
-## Connect
-
-[VK](https://vk.com/id176468928)
