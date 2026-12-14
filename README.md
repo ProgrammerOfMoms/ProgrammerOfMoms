@@ -1,25 +1,19 @@
 # David Tohunts
-**Python developer**  ·  Home automation  /  Backend  /  CLI tools
 
-I like building small tools that answer specific questions about the systems I run at home.
+Python developer focused on backend development and automation.
 
-### When did the sensor go quiet?
-[**Gapwatch ↗**](https://github.com/ProgrammerOfMoms/gapwatch) scans a CSV stream for gaps between readings.
+I build web applications and command-line tools. My home lab is where I try out new ideas, from connecting smart devices to figuring out why a sensor stopped reporting.
 
-```text
-10:00  ●──● ·  ·  ·  ●  10:05
-          └── 240s ──┘
-```
+## Focus Areas
 
-### What changed in the config?
-[**JSON Trail ↗**](https://github.com/ProgrammerOfMoms/json-trail) compares two JSON files and reports the paths that changed.
+- **Backend development** — Web applications and small services with Python and Django.
+- **Home automation** — Device integrations, sensor monitoring, and tools like [Gapwatch](https://github.com/ProgrammerOfMoms/gapwatch) for finding gaps in sensor logs.
+- **Developer tools** — Utilities like [JSON Trail](https://github.com/ProgrammerOfMoms/json-trail), which shows what changed between two JSON files.
 
-```diff
-- "/room/fan"
-+ "/room/light"
-~ "/room/temp"
-```
+## Interests
 
----
+I enjoy experimenting with self-hosted services and exploring how AI assistants can help with everyday programming tasks.
 
-[Game of Life](https://github.com/ProgrammerOfMoms/react-app-game-of-life)  ·  [Django blog](https://github.com/ProgrammerOfMoms/django_blog)  ·  [All repositories →](https://github.com/ProgrammerOfMoms?tab=repositories)
+## Connect
+
+[VK](https://vk.com/id176468928)
